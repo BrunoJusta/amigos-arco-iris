@@ -104,6 +104,10 @@ export default function Painel() {
     if (mudou) mudar('adivinhas', ad);
     avisar('Também juntei ' + lista.map((x) => x.nome).join(', ') + ' às personagens.');
   }
+  function juntarCen(lista) {
+    mudar('cenarios', [...cenarios, ...lista]);
+    avisar('Também juntei os cenários ' + lista.map((x) => x.nome).join(', ') + '.');
+  }
   function irPara(s) { setSeccao(s); setMenu(false); try { history.replaceState(null, '', '#' + s); } catch {} window.scrollTo(0, 0); }
   async function sair() {
     if (pendentes.length && !(await confirmar({ titulo: 'Sair sem guardar?', texto: 'Tens alterações por guardar. Se saíres agora, perdes essas alterações.', confirmar: 'Sair', perigo: true }))) return;
@@ -167,7 +171,7 @@ export default function Painel() {
         {estado && !estado.r2 && <div className="faixa"><TriangleAlert size={16} /><span>O armazenamento R2 ainda não está configurado. Podes ver e experimentar o conteúdo, mas não guardar nem enviar ficheiros. Segue o README para configurar as variáveis de ambiente no Vercel.</span></div>}
 
         {seccao === 'livros' ? (
-          <Livros livros={valor('livros') || []} set={(v) => mudar('livros', v)} juntarPers={juntarPers} cenarios={cenarios} cena={cena} irPara={irPara} {...comum} />
+          <Livros livros={valor('livros') || []} set={(v) => mudar('livros', v)} juntarPers={juntarPers} juntarCen={juntarCen} cenarios={cenarios} cena={cena} irPara={irPara} {...comum} />
         ) : (
           <main className="bo-corpo">
             {seccao === 'resumo' && <Resumo c={conteudo} valor={valor} estado={estado} irPara={irPara} {...comum} aoRepor={(t) => setConteudo((c) => ({ ...c, reset: t }))} />}

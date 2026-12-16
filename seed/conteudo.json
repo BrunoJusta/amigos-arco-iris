@@ -401,6 +401,106 @@
     "r": 1.15
    },
    "extra": 1
+  },
+  {
+   "id": "zesardinha",
+   "nome": "Zé Sardinha",
+   "img": "/personagens/zesardinha.jpg",
+   "frase": "Olá, olá! Sardinha de botas nunca escorrega!",
+   "tom": {
+    "p": 1.3,
+    "r": 1.1
+   }
+  },
+  {
+   "id": "carolina",
+   "nome": "Árvore Carolina",
+   "img": "/personagens/carolina.jpg",
+   "frase": "As minhas luzes são para todos!",
+   "tom": {
+    "p": 1.2,
+    "r": 0.92
+   }
+  },
+  {
+   "id": "rudolfo",
+   "nome": "Rena Rudolfo",
+   "img": "/personagens/rudolfo.jpg",
+   "frase": "Nariz aceso, caminho certo!",
+   "tom": {
+    "p": 1.1,
+    "r": 1.0
+   }
+  },
+  {
+   "id": "joaquim",
+   "nome": "Elfo Joaquim",
+   "img": "/personagens/joaquim.jpg",
+   "frase": "Martelo na mão, brinquedo feito!",
+   "tom": {
+    "p": 1.45,
+    "r": 1.1
+   }
+  },
+  {
+   "id": "afonso",
+   "nome": "Elfo Afonso",
+   "img": "/personagens/afonso.jpg",
+   "frase": "Calma, está tudo na lista.",
+   "tom": {
+    "p": 1.35,
+    "r": 0.95
+   }
+  },
+  {
+   "id": "joana",
+   "nome": "Elfa Joana",
+   "img": "/personagens/joana.jpg",
+   "frase": "Um laço bonito faz um presente feliz!",
+   "tom": {
+    "p": 1.55,
+    "r": 1.05
+   }
+  },
+  {
+   "id": "painatal",
+   "nome": "Pai Natal",
+   "img": "/personagens/painatal.jpg",
+   "frase": "Ho, ho, ho! Feliz Natal!",
+   "tom": {
+    "p": 0.7,
+    "r": 0.85
+   }
+  },
+  {
+   "id": "maenatal",
+   "nome": "Mãe Natal",
+   "img": "/personagens/maenatal.jpg",
+   "frase": "Bolachinhas quentinhas para quem tem frio!",
+   "tom": {
+    "p": 1.05,
+    "r": 0.88
+   }
+  },
+  {
+   "id": "filipe",
+   "nome": "Boneco de Neve Filipe",
+   "img": "/personagens/filipe.jpg",
+   "frase": "Um abraço gelado, mas cheio de carinho!",
+   "tom": {
+    "p": 1.0,
+    "r": 0.95
+   }
+  },
+  {
+   "id": "mario",
+   "nome": "Quebra-Nozes Mário",
+   "img": "/personagens/mario.jpg",
+   "frase": "Crac! Sempre de guarda!",
+   "tom": {
+    "p": 0.85,
+    "r": 0.9
+   }
   }
  ],
  "livros": [
@@ -25429,6 +25529,2062 @@
      "ok": 0
     }
    ]
+  },
+  {
+   "n": 101,
+   "t": "Natal 1 · A Carta da Francisca",
+   "capa": "francisca",
+   "pags": [
+    {
+     "c": "quarto",
+     "q": [
+      "francisca"
+     ],
+     "x": [
+      "Faltavam três dias para o Natal. Lá na Estela, a Francisca estava sentada à mesa, de língua de fora, a escrever a carta mais importante do ano: a carta para o Pai Natal."
+     ]
+    },
+    {
+     "c": "quarto",
+     "q": [
+      "francisca",
+      "bruno"
+     ],
+     "x": [
+      "O Padrinho Bruno ajudava com as letras mais difíceis.",
+      [
+       "bruno",
+       "Natal escreve-se com N grande, afilhada. É uma palavra muito importante."
+      ],
+      [
+       "francisca",
+       "Tão importante como Francisca?"
+      ],
+      [
+       "bruno",
+       "Quase, quase."
+      ]
+     ]
+    },
+    {
+     "c": "quarto",
+     "q": [
+      "francisca"
+     ],
+     "x": [
+      "Na carta, a Francisca não pediu brinquedos. Escreveu assim: Querido Pai Natal, este ano queria que todos os meus amigos tivessem um Natal feliz. E queria muito conhecer as tuas renas. Beijinhos da Francisca."
+     ],
+     "o": {
+      "carta": 1
+     }
+    },
+    {
+     "c": "rua",
+     "q": [
+      "ernesto"
+     ],
+     "x": [
+      "Ding-dong! Era o Ouriço Ernesto, com o saco do correio às costas e um gorro de lã enfiado nos picos.",
+      [
+       "ernesto",
+       "Correio! Correio para o Polo Norte? É a última carta do ano!"
+      ]
+     ],
+     "o": {
+      "carta": 1
+     }
+    },
+    {
+     "c": "rua",
+     "q": [
+      "francisca",
+      "ernesto"
+     ],
+     "x": [
+      "A Francisca entregou a carta com muito cuidado.",
+      [
+       "ernesto",
+       "As cartas de Natal seguem pelo rio até ao mar, e do mar até ao Polo Norte."
+      ],
+      [
+       "francisca",
+       "Pelo rio? E quem é que as leva?"
+      ],
+      [
+       "ernesto",
+       "Ah! Isso é segredo dos carteiros."
+      ]
+     ]
+    },
+    {
+     "c": "quarto",
+     "q": [
+      "francisca"
+     ],
+     "x": [
+      "Nessa noite, a Francisca não conseguia dormir. Lá fora começou a cair neve, coisa rara na Estela. E o balde mágico, ao pé da janela, começou a brilhar."
+     ],
+     "o": {
+      "noite": 1
+     },
+     "b": 1
+    },
+    {
+     "c": "quarto",
+     "x": [
+      "Plim, plim, plim! O relógio da mesa de cabeceira parou. A casa inteira ficou quietinha, à espera."
+     ],
+     "o": {
+      "noite": 1,
+      "relogio": 1
+     },
+     "b": 1,
+     "plim": 1
+    },
+    {
+     "c": "bosque",
+     "q": [
+      "zesardinha"
+     ],
+     "x": [
+      "Toc, toc, toc. Alguém batia à janela. A Francisca espreitou e viu... uma sardinha! Uma sardinha prateada, de gorro vermelho, cachecol e umas botas amarelas de borracha."
+     ],
+     "o": {
+      "neve": 1
+     }
+    },
+    {
+     "c": "bosque",
+     "q": [
+      "zesardinha",
+      "francisca"
+     ],
+     "x": [
+      [
+       "zesardinha",
+       "Olá, olá! Sardinha de botas nunca escorrega! Eu sou o Zé Sardinha, o carteiro do mar."
+      ],
+      [
+       "francisca",
+       "Uma sardinha que anda?"
+      ],
+      [
+       "zesardinha",
+       "Com estas botas ando, salto e até danço o vira!"
+      ]
+     ],
+     "o": {
+      "neve": 1
+     }
+    },
+    {
+     "c": "bosque",
+     "q": [
+      "zesardinha"
+     ],
+     "x": [
+      [
+       "zesardinha",
+       "Sou eu que levo as cartas de Natal pelo rio, até ao Polo Norte. Mas a tua carta é especial. O Pai Natal pediu-me que te viesse buscar."
+      ]
+     ],
+     "o": {
+      "neve": 1,
+      "carta": 1
+     }
+    },
+    {
+     "c": "bosque",
+     "q": [
+      "francisca",
+      "zesardinha"
+     ],
+     "x": [
+      [
+       "francisca",
+       "A mim? Porquê?"
+      ],
+      [
+       "zesardinha",
+       "Há um problema lá no Polo Norte. Um problema grande. E o Pai Natal diz que só uma menina que pede um Natal feliz para os outros é que o pode ajudar."
+      ]
+     ],
+     "o": {
+      "neve": 1
+     }
+    },
+    {
+     "c": "quarto",
+     "q": [
+      "francisca",
+      "maia"
+     ],
+     "x": [
+      "A Francisca fez um desenho e deixou-o na almofada da mãe: ela, uma sardinha e uma estrela. Por via das dúvidas.",
+      [
+       "maia",
+       "Snif, snif... Cheira a peixe e a aventura! Eu também vou!"
+      ]
+     ],
+     "o": {
+      "noite": 1,
+      "desenho": 1
+     }
+    },
+    {
+     "c": "bosque",
+     "q": [
+      "francisca",
+      "maia",
+      "zesardinha"
+     ],
+     "x": [
+      "Nesse momento, ouviu-se um sininho lá no alto. Tlim, tlim, tlim! E uma luz vermelha começou a descer por entre os flocos de neve...",
+      "Continua..."
+     ],
+     "o": {
+      "neve": 1
+     },
+     "b": 1
+    }
+   ],
+   "perg": [
+    {
+     "q": "Quem levou a carta da Francisca para o correio?",
+     "quem": "francisca",
+     "ops": [
+      {
+       "img": "ernesto"
+      },
+      {
+       "img": "mario"
+      },
+      {
+       "img": "rudolfo"
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "q": "De que cor são as botas do Zé Sardinha?",
+     "quem": "zesardinha",
+     "ops": [
+      {
+       "cor": "azul",
+       "d": "azuis"
+      },
+      {
+       "cor": "vermelho",
+       "d": "vermelhas"
+      },
+      {
+       "cor": "amarelo",
+       "d": "amarelas"
+      }
+     ],
+     "ok": 2
+    },
+    {
+     "q": "Quem veio buscar a Francisca?",
+     "quem": "maia",
+     "ops": [
+      {
+       "img": "filipe"
+      },
+      {
+       "img": "zesardinha"
+      },
+      {
+       "img": "painatal"
+      }
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "n": 102,
+   "t": "Natal 2 · O Nariz do Rudolfo",
+   "capa": "rudolfo",
+   "pags": [
+    {
+     "c": "bosque",
+     "q": [
+      "rudolfo"
+     ],
+     "x": [
+      "A luz vermelha era um nariz! Um nariz redondo e brilhante, na cara de uma rena castanha, de casaco aos quadrados e botinhas verdes."
+     ],
+     "o": {
+      "neve": 1,
+      "treno": 1
+     }
+    },
+    {
+     "c": "bosque",
+     "q": [
+      "rudolfo"
+     ],
+     "x": [
+      [
+       "rudolfo",
+       "Boa noite! Eu sou a Rena Rudolfo. Nariz aceso, caminho certo!"
+      ],
+      "Atrás dele vinha um trenó pequenino, vermelho, com sininhos dourados."
+     ],
+     "o": {
+      "neve": 1,
+      "treno": 1
+     }
+    },
+    {
+     "c": "bosque",
+     "q": [
+      "francisca",
+      "rudolfo",
+      "maia"
+     ],
+     "x": [
+      [
+       "francisca",
+       "Tu és uma das renas do Pai Natal? Eu escrevi na carta que queria conhecer as renas!"
+      ],
+      [
+       "rudolfo",
+       "Pois aqui tens uma. E das mais rápidas!"
+      ],
+      [
+       "maia",
+       "Snif... Cheira a feno e a bolachas."
+      ]
+     ],
+     "o": {
+      "treno": 1
+     }
+    },
+    {
+     "c": "bosque",
+     "q": [
+      "zesardinha"
+     ],
+     "x": [
+      [
+       "zesardinha",
+       "Todos para o trenó! Eu vou à frente, a ler o mapa."
+      ],
+      "Só que o Zé segurava o mapa ao contrário. Mas ninguém lhe disse nada, porque ele estava muito contente."
+     ],
+     "o": {
+      "neve": 1,
+      "treno": 1
+     }
+    },
+    {
+     "c": "ceu",
+     "q": [
+      "francisca",
+      "maia"
+     ],
+     "x": [
+      "O trenó deu um pulinho, depois outro, e de repente... estavam a voar! A casa da Francisca ficou pequenina lá em baixo, como uma casinha de brincar."
+     ]
+    },
+    {
+     "c": "ceu",
+     "q": [
+      "francisca",
+      "zesardinha"
+     ],
+     "x": [
+      [
+       "francisca",
+       "Uau! As nuvens parecem algodão-doce!"
+      ],
+      [
+       "zesardinha",
+       "E sabem a sal! Não, espera... isso é o mar."
+      ]
+     ]
+    },
+    {
+     "c": "ceu",
+     "q": [
+      "rudolfo"
+     ],
+     "x": [
+      "Mas, a meio da viagem, entraram numa tempestade de neve. Tudo ficou branco. Não se via o céu, não se via o chão, não se via nada."
+     ],
+     "o": {
+      "nevoeiro": 2
+     }
+    },
+    {
+     "c": "ceu",
+     "q": [
+      "zesardinha",
+      "maia"
+     ],
+     "x": [
+      [
+       "zesardinha",
+       "Ai, ai, ai! Para que lado é o norte? O mapa está todo molhado!"
+      ],
+      [
+       "maia",
+       "E o meu nariz só cheira a neve!"
+      ]
+     ],
+     "o": {
+      "nevoeiro": 2
+     }
+    },
+    {
+     "c": "ceu",
+     "q": [
+      "rudolfo"
+     ],
+     "x": [
+      [
+       "rudolfo",
+       "Não tenham medo. Segurem-se bem."
+      ],
+      "O Rudolfo respirou fundo e o nariz dele brilhou, brilhou, brilhou, como uma lanterna vermelha no meio do branco."
+     ],
+     "o": {
+      "nevoeiro": 2
+     },
+     "plim": 1
+    },
+    {
+     "c": "ceu",
+     "q": [
+      "francisca",
+      "rudolfo"
+     ],
+     "x": [
+      [
+       "francisca",
+       "Rudolfo, o teu nariz é mágico!"
+      ],
+      [
+       "rudolfo",
+       "Quando eu era pequeno, as outras renas riam-se dele. Mas o Pai Natal disse-me: aquilo que te faz diferente pode ser aquilo que ajuda os outros."
+      ]
+     ],
+     "o": {
+      "nevoeiro": 2
+     }
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "rudolfo"
+     ],
+     "x": [
+      "A pouco e pouco, a neve acalmou. Lá em baixo apareceu uma casinha vermelha, de telhado branco e janelas acesas, no meio de pinheiros cheios de neve.",
+      [
+       "rudolfo",
+       "Chegámos ao Polo Norte!"
+      ]
+     ],
+     "o": {
+      "treno": 1
+     }
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "filipe"
+     ],
+     "x": [
+      "À porta estava um boneco de neve, de chapéu alto, cachecol às riscas e luvas castanhas. Acenava com o braço de pau.",
+      [
+       "filipe",
+       "Bem-vindos! Eu sou o Filipe. Um abraço gelado, mas cheio de carinho!"
+      ]
+     ],
+     "o": {
+      "neve": 1
+     }
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "filipe",
+      "francisca"
+     ],
+     "x": [
+      "O Filipe deu um abraço à Francisca. Era fresquinho, mas era um abraço muito bom.",
+      [
+       "filipe",
+       "Ainda bem que chegaram. O Pai Natal está à vossa espera... e está muito preocupado."
+      ],
+      "Continua..."
+     ],
+     "o": {
+      "neve": 1
+     }
+    }
+   ],
+   "perg": [
+    {
+     "q": "De que cor é o nariz do Rudolfo?",
+     "quem": "rudolfo",
+     "ops": [
+      {
+       "cor": "azul",
+       "d": "azul"
+      },
+      {
+       "cor": "vermelho",
+       "d": "vermelho"
+      },
+      {
+       "cor": "verde",
+       "d": "verde"
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "q": "O que apareceu a meio da viagem?",
+     "quem": "zesardinha",
+     "ops": [
+      {
+       "obj": "nevoeiro",
+       "v": 2,
+       "d": "uma tempestade de neve"
+      },
+      {
+       "obj": "arco",
+       "d": "um arco-íris"
+      },
+      {
+       "svg": "lua",
+       "d": "uma lua cheia"
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "q": "Quem estava à porta da casa do Pai Natal?",
+     "quem": "francisca",
+     "ops": [
+      {
+       "img": "gelino"
+      },
+      {
+       "img": "balu"
+      },
+      {
+       "img": "filipe"
+      }
+     ],
+     "ok": 2
+    }
+   ]
+  },
+  {
+   "n": 103,
+   "t": "Natal 3 · A Árvore que Perdeu a Luz",
+   "capa": "carolina",
+   "pags": [
+    {
+     "c": "polonoite",
+     "q": [
+      "painatal"
+     ],
+     "x": [
+      "A porta abriu-se e apareceu um senhor gordinho, de barba branca como a neve, fato vermelho e cinto preto com uma fivela dourada.",
+      [
+       "painatal",
+       "Ho, ho, ho! Francisca! Que bom que vieste."
+      ]
+     ]
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "painatal",
+      "francisca"
+     ],
+     "x": [
+      [
+       "francisca",
+       "Pai Natal! Tu existes mesmo!"
+      ],
+      [
+       "painatal",
+       "Claro que existo. Só estou um bocadinho mais preocupado do que é costume."
+      ]
+     ]
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "painatal"
+     ],
+     "x": [
+      [
+       "painatal",
+       "Vem comigo. Quero apresentar-te uma amiga muito especial."
+      ]
+     ],
+     "o": {
+      "neve": 1
+     }
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "carolina"
+     ],
+     "x": [
+      "Ao lado da casa havia uma árvore de Natal. Tinha bolas vermelhas e douradas, luzinhas penduradas e umas botinhas vermelhas com meias às riscas. Sim, a árvore tinha pernas!"
+     ],
+     "o": {
+      "neve": 1
+     }
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "carolina"
+     ],
+     "x": [
+      "Mas a estrela, lá no cimo, estava apagada. E a árvore estava muito, muito triste.",
+      [
+       "carolina",
+       "Olá... Eu sou a Carolina."
+      ]
+     ]
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "painatal",
+      "carolina"
+     ],
+     "x": [
+      [
+       "painatal",
+       "A estrela da Carolina é a estrela mais importante do Natal. Na noite de Natal, é a luz dela que mostra o caminho ao trenó, de casa em casa."
+      ]
+     ]
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "francisca",
+      "painatal"
+     ],
+     "x": [
+      [
+       "painatal",
+       "Mas há dois dias a estrela apagou-se, e ninguém sabe porquê. Sem ela, o trenó não encontra as casas dos meninos."
+      ],
+      [
+       "francisca",
+       "Então... não há Natal?"
+      ]
+     ]
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "carolina",
+      "francisca"
+     ],
+     "x": [
+      [
+       "carolina",
+       "A culpa deve ser minha. Se calhar já não sou uma árvore especial."
+      ],
+      [
+       "francisca",
+       "Isso não é verdade! Tu és linda!"
+      ],
+      "Mas a Carolina só suspirou, e uma bola dourada tremeu no ramo."
+     ]
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "maia"
+     ],
+     "x": [
+      [
+       "maia",
+       "Snif, snif... Cheira a tristeza. Mas também cheira a outra coisa... cheira a zanga."
+      ],
+      "A Francisca ficou a pensar. Uma zanga? De quem?"
+     ],
+     "o": {
+      "neve": 1
+     }
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "painatal",
+      "francisca"
+     ],
+     "x": [
+      [
+       "painatal",
+       "Amanhã de manhã procuramos pistas. Aqui no Polo Norte o tempo é mágico: uma noite cá é só um piscar de olhos lá em tua casa."
+      ],
+      "A Francisca pousou o balde ao pé da Carolina. O balde brilhou baixinho, como quem dá a mão."
+     ],
+     "b": 1
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "zesardinha",
+      "rudolfo"
+     ],
+     "x": [
+      [
+       "zesardinha",
+       "Eu fico de guarda à Carolina!"
+      ],
+      "E ficou mesmo. Durante cinco minutos. Depois adormeceu, encostado ao Rudolfo, a ressonar: frrr-plof, frrr-plof."
+     ]
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "carolina"
+     ],
+     "x": [
+      "E a Carolina ficou acordada na neve, a olhar para o céu, à espera de voltar a brilhar.",
+      "Continua..."
+     ],
+     "o": {
+      "neve": 1
+     }
+    }
+   ],
+   "perg": [
+    {
+     "q": "Quem é a árvore de Natal?",
+     "quem": "painatal",
+     "ops": [
+      {
+       "img": "filipe"
+      },
+      {
+       "img": "carolina"
+      },
+      {
+       "img": "joana"
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "q": "O que se apagou na árvore?",
+     "quem": "carolina",
+     "ops": [
+      {
+       "svg": "estrela",
+       "d": "a estrela"
+      },
+      {
+       "svg": "lua",
+       "d": "a lua"
+      },
+      {
+       "obj": "lanterna",
+       "d": "a lanterna"
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "q": "Quem ficou de guarda e adormeceu?",
+     "quem": "rudolfo",
+     "ops": [
+      {
+       "img": "painatal"
+      },
+      {
+       "img": "mario"
+      },
+      {
+       "img": "zesardinha"
+      }
+     ],
+     "ok": 2
+    }
+   ]
+  },
+  {
+   "n": 104,
+   "t": "Natal 4 · A Oficina dos Elfos",
+   "capa": "joaquim",
+   "pags": [
+    {
+     "c": "polo",
+     "x": [
+      "De manhã, o sol nasceu cor-de-rosa por cima da neve. E a Francisca acordou com um barulho: pum, pum, pum! Vinha da oficina do Pai Natal."
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "joaquim"
+     ],
+     "x": [
+      "Lá dentro havia prateleiras cheias de brinquedos. Um elfo de caracóis cor de laranja dava marteladas num cavalinho de madeira.",
+      [
+       "joaquim",
+       "Martelo na mão, brinquedo feito! Olá! Eu sou o Joaquim."
+      ]
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "afonso"
+     ],
+     "x": [
+      "Ao lado, outro elfo, de óculos redondinhos, lia um papel enorme, enrolado como um caracol.",
+      [
+       "afonso",
+       "Calma, está tudo na lista. Eu sou o Afonso. Sou eu que guardo a lista dos meninos."
+      ]
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "joana"
+     ],
+     "x": [
+      "Ao fundo, uma elfa de tranças e laços vermelhos embrulhava presentes tão depressa que nem se lhe viam as mãos.",
+      [
+       "joana",
+       "Um laço bonito faz um presente feliz! Eu sou a Joana."
+      ]
+     ],
+     "o": {
+      "presentes": 1
+     }
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "francisca",
+      "joana"
+     ],
+     "x": [
+      [
+       "francisca",
+       "Joana, sabes porque é que a estrela da Carolina se apagou?"
+      ],
+      "A Joana parou de embrulhar e olhou de lado para o Joaquim e para o Afonso.",
+      [
+       "joana",
+       "Hum... Talvez seja melhor perguntares àqueles dois."
+      ]
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "joaquim",
+      "afonso"
+     ],
+     "x": [
+      "O Joaquim e o Afonso nem olharam um para o outro.",
+      [
+       "joaquim",
+       "Pergunta ao Afonso. Ele é que sabe tudo."
+      ],
+      [
+       "afonso",
+       "Pergunta ao Joaquim. Ele é que faz barulho com tudo."
+      ]
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "joaquim",
+      "afonso"
+     ],
+     "x": [
+      "E começaram outra vez a discutir.",
+      [
+       "joaquim",
+       "A minha mesa precisa de mais espaço!"
+      ],
+      [
+       "afonso",
+       "E a minha lista precisa de sossego!"
+      ],
+      [
+       "joaquim",
+       "Pum!"
+      ],
+      [
+       "afonso",
+       "Chiu!"
+      ]
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "joana",
+      "francisca"
+     ],
+     "x": [
+      [
+       "joana",
+       "Estão assim há três dias. Antes eram os melhores amigos. O Joaquim construía os brinquedos e o Afonso escrevia neles o nome de cada menino."
+      ]
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "maia"
+     ],
+     "x": [
+      [
+       "maia",
+       "Snif, snif... É isto! Este cheiro a zanga é igualzinho ao que estava ao pé da Carolina!"
+      ]
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "francisca"
+     ],
+     "x": [
+      "A Francisca abriu muito os olhos e fez as contas pelos dedos.",
+      [
+       "francisca",
+       "Os elfos estão zangados há três dias... e a estrela apagou-se há dois. Será que uma coisa tem a ver com a outra?"
+      ]
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "painatal",
+      "joaquim"
+     ],
+     "x": [
+      [
+       "painatal",
+       "Meninos, meninos! Ainda falta embrulhar metade dos presentes."
+      ],
+      "Mas o Joaquim e o Afonso viraram a cara, cada um para o seu lado."
+     ],
+     "o": {
+      "presentes": 1
+     }
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "francisca",
+      "zesardinha"
+     ],
+     "x": [
+      [
+       "zesardinha",
+       "Tenho uma ideia! Vamos perguntar a quem vê tudo o que se passa nesta oficina."
+      ],
+      [
+       "francisca",
+       "E quem é?"
+      ],
+      [
+       "zesardinha",
+       "O guarda que nunca dorme!"
+      ],
+      "Continua..."
+     ]
+    }
+   ],
+   "perg": [
+    {
+     "q": "Quem é o elfo do martelo?",
+     "quem": "joana",
+     "ops": [
+      {
+       "img": "afonso"
+      },
+      {
+       "img": "joaquim"
+      },
+      {
+       "img": "joana"
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "q": "Quem guarda a lista dos meninos?",
+     "quem": "joaquim",
+     "ops": [
+      {
+       "img": "afonso"
+      },
+      {
+       "img": "mario"
+      },
+      {
+       "img": "rudolfo"
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "q": "O que faz a Elfa Joana?",
+     "quem": "francisca",
+     "ops": [
+      {
+       "obj": "bolo",
+       "d": "faz bolos"
+      },
+      {
+       "obj": "mota",
+       "d": "anda de mota"
+      },
+      {
+       "obj": "presentes",
+       "d": "embrulha presentes"
+      }
+     ],
+     "ok": 2
+    }
+   ]
+  },
+  {
+   "n": 105,
+   "t": "Natal 5 · O Quebra-Nozes Mário",
+   "capa": "mario",
+   "pags": [
+    {
+     "c": "oficina",
+     "q": [
+      "mario"
+     ],
+     "x": [
+      "No canto mais alto da oficina, em cima de uma caixa, estava um soldadinho de madeira. Tinha um chapéu preto muito alto, casaco vermelho com botões dourados e uma barba branca e pontiaguda."
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "mario"
+     ],
+     "x": [
+      [
+       "mario",
+       "Crac! Sempre de guarda! Eu sou o Quebra-Nozes Mário. Parto nozes, guardo os brinquedos e nunca, nunca durmo."
+      ]
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "zesardinha",
+      "mario"
+     ],
+     "x": [
+      [
+       "zesardinha",
+       "Nunca? Nem uma sestazinha?"
+      ],
+      [
+       "mario",
+       "Nem meia. Um guarda que dorme não é um guarda. É uma almofada."
+      ]
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "francisca",
+      "mario"
+     ],
+     "x": [
+      [
+       "francisca",
+       "Mário, viste o que aconteceu à estrela da Carolina?"
+      ],
+      "O Mário pôs-se muito direito e muito sério. Depois baixou a voz.",
+      [
+       "mario",
+       "Vi tudo. Pela janela."
+      ]
+     ]
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "joaquim",
+      "afonso"
+     ],
+     "x": [
+      [
+       "mario",
+       "Há três dias, à noite, o Joaquim e o Afonso foram lá fora buscar uma caixa de laços, ao pé da Carolina."
+      ]
+     ],
+     "o": {
+      "neve": 1
+     }
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "joaquim",
+      "afonso"
+     ],
+     "x": [
+      "O Afonso ia a ler a lista e não viu o martelo do Joaquim no chão. Tropeçou, e a lista voou e caiu na neve.",
+      [
+       "afonso",
+       "A minha lista! Toda molhada! A culpa é tua, Joaquim!"
+      ],
+      [
+       "joaquim",
+       "Eu não fiz de propósito!"
+      ]
+     ],
+     "o": {
+      "neve": 1
+     }
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "joaquim",
+      "afonso",
+      "carolina"
+     ],
+     "x": [
+      "E zangaram-se ali mesmo, por baixo da Carolina, a gritar muito alto.",
+      [
+       "joaquim",
+       "Tu nunca vês por onde andas!"
+      ],
+      [
+       "afonso",
+       "E tu deixas tudo espalhado!"
+      ]
+     ]
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "carolina"
+     ],
+     "x": [
+      "A Carolina ouviu tudo. E cada palavra zangada era como um floco de neve gelado a cair na estrela dela. Uma luzinha apagava-se, depois outra, e mais outra..."
+     ],
+     "o": {
+      "neve": 1
+     }
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "mario",
+      "francisca"
+     ],
+     "x": [
+      [
+       "mario",
+       "Na manhã seguinte, a estrela estava apagada."
+      ],
+      [
+       "francisca",
+       "Já percebi! A estrela da Carolina brilha com a luz da amizade. E a zanga apagou-a!"
+      ]
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "painatal",
+      "mario"
+     ],
+     "x": [
+      [
+       "painatal",
+       "Ho... ho... ho. Faz todo o sentido. Aquela estrela brilha com aquilo que damos uns aos outros: carinho, ajuda, abraços. E quando os amigos se zangam, ela fica sem luz."
+      ]
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "mario"
+     ],
+     "x": [
+      [
+       "mario",
+       "Eu queria ter dito alguma coisa. Mas pensei que os guardas não se metem em zangas. Ficam só muito direitos."
+      ],
+      [
+       "mario",
+       "Se calhar um bom guarda também ajuda os amigos a fazer as pazes."
+      ]
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "francisca",
+      "mario",
+      "zesardinha"
+     ],
+     "x": [
+      [
+       "francisca",
+       "Então já sabemos o que temos de fazer!"
+      ],
+      [
+       "zesardinha",
+       "Partir nozes?"
+      ],
+      [
+       "francisca",
+       "Não! Ajudar o Joaquim e o Afonso a fazerem as pazes!"
+      ],
+      [
+       "mario",
+       "Crac! Contem comigo."
+      ],
+      "Continua..."
+     ]
+    }
+   ],
+   "perg": [
+    {
+     "q": "Quem nunca dorme?",
+     "quem": "zesardinha",
+     "ops": [
+      {
+       "img": "zesardinha"
+      },
+      {
+       "img": "painatal"
+      },
+      {
+       "img": "mario"
+      }
+     ],
+     "ok": 2
+    },
+    {
+     "q": "De que cor é o casaco do Mário?",
+     "quem": "mario",
+     "ops": [
+      {
+       "cor": "vermelho",
+       "d": "vermelho"
+      },
+      {
+       "cor": "verde",
+       "d": "verde"
+      },
+      {
+       "cor": "azul",
+       "d": "azul"
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "q": "Porque é que a estrela se apagou?",
+     "quem": "francisca",
+     "ops": [
+      {
+       "obj": "trovoada",
+       "d": "por causa de uma trovoada"
+      },
+      {
+       "img": "joaquim",
+       "d": "por causa da zanga dos elfos"
+      },
+      {
+       "svg": "gelo",
+       "d": "por causa do frio"
+      }
+     ],
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "t": "Natal 6 · As Pazes dos Elfos",
+   "capa": "afonso",
+   "pags": [
+    {
+     "c": "oficina",
+     "q": [
+      "francisca",
+      "joana"
+     ],
+     "x": [
+      "A Francisca e a Joana fizeram um plano. A Joana embrulhou duas caixinhas em papel às estrelas, com laços enormes.",
+      [
+       "joana",
+       "Um presente para cada um. Mas não é um presente qualquer."
+      ]
+     ],
+     "o": {
+      "presentes": 1
+     }
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "francisca"
+     ],
+     "x": [
+      "Na caixinha do Joaquim, a Francisca pôs um desenho: o Joaquim e o Afonso a rir, de braço dado."
+     ],
+     "o": {
+      "desenho": 1
+     }
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "joana"
+     ],
+     "x": [
+      "Na caixinha do Afonso, a Joana pôs uma lista nova. Tinha-a copiado toda à mão durante a noite, com a letra mais bonita que sabia."
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "joaquim",
+      "afonso"
+     ],
+     "x": [
+      "O Joaquim e o Afonso abriram as caixinhas ao mesmo tempo. E ficaram calados durante muito tempo."
+     ],
+     "o": {
+      "presentes": 1
+     }
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "afonso",
+      "joana"
+     ],
+     "x": [
+      [
+       "afonso",
+       "Joana... copiaste a lista toda? Deves ter ficado acordada a noite inteira!"
+      ],
+      [
+       "joana",
+       "Fiquei. Mas os amigos ajudam-se."
+      ]
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "joaquim"
+     ],
+     "x": [
+      "O Joaquim olhou para o desenho e coçou os caracóis.",
+      [
+       "joaquim",
+       "Eu já nem me lembrava de como era bom rir com o Afonso."
+      ]
+     ],
+     "o": {
+      "desenho": 1
+     }
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "mario",
+      "joaquim",
+      "afonso"
+     ],
+     "x": [
+      [
+       "mario",
+       "Crac! Posso dizer uma coisa? Eu vi tudo. O Joaquim não deixou o martelo no chão de propósito. E o Afonso não tropeçou de propósito. Foi só um acidente."
+      ]
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "joaquim",
+      "afonso"
+     ],
+     "x": [
+      [
+       "joaquim",
+       "Desculpa, Afonso. Eu devia ter arrumado o martelo. E não devia ter gritado."
+      ],
+      [
+       "afonso",
+       "Desculpa eu, Joaquim. Devia ter olhado por onde andava. E eu também gritei."
+      ]
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "joaquim",
+      "afonso",
+      "joana"
+     ],
+     "x": [
+      "E então deram um abraço, daqueles com palmadinhas nas costas. A Joana bateu palmas e os guizos das botas dela tocaram: tlim, tlim!"
+     ]
+    },
+    {
+     "c": "polo",
+     "q": [
+      "carolina"
+     ],
+     "x": [
+      "Nesse momento, lá fora, aconteceu uma coisa. No cimo da Carolina, a estrela deu uma piscadela. Uma só, pequenina."
+     ],
+     "o": {
+      "neve": 1
+     },
+     "plim": 1
+    },
+    {
+     "c": "polo",
+     "q": [
+      "francisca",
+      "carolina"
+     ],
+     "x": [
+      [
+       "francisca",
+       "Viram? Brilhou!"
+      ],
+      [
+       "carolina",
+       "Senti uma coisa quentinha... aqui, no meio dos ramos."
+      ],
+      "Mas logo a seguir a estrela voltou a apagar-se."
+     ]
+    },
+    {
+     "c": "polo",
+     "q": [
+      "painatal",
+      "francisca"
+     ],
+     "x": [
+      [
+       "painatal",
+       "As pazes devolveram-lhe a primeira faísca. Mas para brilhar a noite toda, a estrela precisa de muito mais luz de amizade."
+      ],
+      [
+       "francisca",
+       "Então vamos juntar toda a gente!"
+      ],
+      "Continua..."
+     ]
+    }
+   ],
+   "perg": [
+    {
+     "q": "Quem copiou a lista toda à mão?",
+     "quem": "afonso",
+     "ops": [
+      {
+       "img": "filipe"
+      },
+      {
+       "img": "joana"
+      },
+      {
+       "img": "maenatal"
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "q": "Quantas vezes piscou a estrela?",
+     "quem": "carolina",
+     "ops": [
+      {
+       "num": 3,
+       "d": "três"
+      },
+      {
+       "num": 1,
+       "d": "uma"
+      },
+      {
+       "num": 10,
+       "d": "dez"
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "q": "Quem viu tudo e ajudou os elfos?",
+     "quem": "joaquim",
+     "ops": [
+      {
+       "img": "mario"
+      },
+      {
+       "img": "ernesto"
+      },
+      {
+       "img": "bia"
+      }
+     ],
+     "ok": 0
+    }
+   ]
+  },
+  {
+   "n": 107,
+   "t": "Natal 7 · Uma Estrela para a Carolina",
+   "capa": "maenatal",
+   "pags": [
+    {
+     "c": "oficina",
+     "q": [
+      "maenatal"
+     ],
+     "x": [
+      "Na cozinha do Polo Norte cheirava a canela e a manteiga. A Mãe Natal tirava do forno um tabuleiro de bolachas em forma de estrela."
+     ],
+     "o": {
+      "bolachas": 1
+     }
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "maenatal",
+      "francisca"
+     ],
+     "x": [
+      [
+       "maenatal",
+       "Bolachinhas quentinhas para quem tem frio! Prova uma, Francisca."
+      ],
+      [
+       "francisca",
+       "Hum! Sabe a Natal!"
+      ]
+     ],
+     "o": {
+      "bolachas": 1
+     }
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "maenatal",
+      "francisca"
+     ],
+     "x": [
+      [
+       "francisca",
+       "Mãe Natal, a estrela precisa de muita luz de amizade. Como é que se arranja tanta?"
+      ],
+      [
+       "maenatal",
+       "É fácil, querida. Cada um dá à Carolina um bocadinho de si. Um presente feito com o coração."
+      ]
+     ]
+    },
+    {
+     "c": "oficina",
+     "q": [
+      "francisca"
+     ],
+     "x": [
+      [
+       "francisca",
+       "E eu conheço alguém que é mesmo feita de luz!"
+      ],
+      "Pegou no balde mágico e chamou baixinho:",
+      [
+       "francisca",
+       "Bia! Estrelinha Bia, precisamos de ti!"
+      ]
+     ],
+     "b": 1,
+     "plim": 1
+    },
+    {
+     "c": "polo",
+     "q": [
+      "bia"
+     ],
+     "x": [
+      "Ziiiiim! Uma estrelinha caiu do céu, rodopiou e aterrou num monte de neve.",
+      [
+       "bia",
+       "Pisca, pisca! Sou a Bia! Chamaste, Francisca?"
+      ]
+     ],
+     "o": {
+      "faisca": 1
+     }
+    },
+    {
+     "c": "polo",
+     "q": [
+      "bia",
+      "carolina"
+     ],
+     "x": [
+      [
+       "bia",
+       "Olá, Carolina. Eu também já perdi o meu brilho, sabes? E foram os amigos que mo devolveram."
+      ],
+      [
+       "carolina",
+       "A sério? Então ainda há esperança?"
+      ]
+     ]
+    },
+    {
+     "c": "polo",
+     "q": [
+      "maenatal",
+      "joana"
+     ],
+     "x": [
+      "Então começou a fila dos presentes. A Mãe Natal pendurou uma bolacha-estrela num ramo. A Joana atou um laço vermelho, o mais bonito que já tinha feito."
+     ],
+     "o": {
+      "bolachas": 1
+     }
+    },
+    {
+     "c": "polo",
+     "q": [
+      "joaquim",
+      "afonso",
+      "mario"
+     ],
+     "x": [
+      "O Joaquim e o Afonso fizeram juntos um anjinho de madeira: um construiu, o outro escreveu Carolina nas asas. O Mário deu a sua noz mais dourada."
+     ]
+    },
+    {
+     "c": "polo",
+     "q": [
+      "filipe",
+      "rudolfo"
+     ],
+     "x": [
+      "O Filipe deu o seu cachecol às riscas. O Rudolfo encostou o nariz aos ramos, e o nariz brilhou: uma luzinha vermelha de presente."
+     ],
+     "o": {
+      "neve": 1
+     }
+    },
+    {
+     "c": "polo",
+     "q": [
+      "zesardinha"
+     ],
+     "x": [
+      "E o Zé Sardinha? O Zé tirou as botas amarelas e pô-las debaixo da árvore.",
+      [
+       "zesardinha",
+       "São as minhas botas preferidas. Mas é para a Carolina não ter frio nos pés!"
+      ],
+      "Toda a gente se riu. E o Zé ficou de barbatanas ao léu na neve: brrr!"
+     ],
+     "o": {
+      "neve": 1
+     }
+    },
+    {
+     "c": "polo",
+     "q": [
+      "francisca",
+      "maia"
+     ],
+     "x": [
+      "A Francisca pendurou um desenho: a Carolina cheia de luz, rodeada de amigos. A Maia deu uma lambidela no tronco.",
+      [
+       "maia",
+       "É o meu presente. Um beijinho de cão!"
+      ]
+     ],
+     "o": {
+      "desenho": 1
+     }
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "carolina"
+     ],
+     "x": [
+      "O sol pôs-se. E então... a estrela piscou uma vez. Duas. Três. E acendeu-se toda, tão forte que a neve à volta ficou dourada!"
+     ],
+     "o": {
+      "neve": 1
+     },
+     "plim": 1
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "carolina",
+      "bia"
+     ],
+     "x": [
+      [
+       "carolina",
+       "Estou a brilhar! Estou mesmo a brilhar!"
+      ],
+      [
+       "bia",
+       "Claro que estás! A luz da amizade é a mais forte de todas."
+      ],
+      "Continua..."
+     ]
+    }
+   ],
+   "perg": [
+    {
+     "q": "Que forma tinham as bolachas da Mãe Natal?",
+     "quem": "maenatal",
+     "ops": [
+      {
+       "svg": "flor",
+       "d": "flor"
+      },
+      {
+       "svg": "estrela",
+       "d": "estrela"
+      },
+      {
+       "svg": "lua",
+       "d": "lua"
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "q": "Quem deu as botas amarelas à Carolina?",
+     "quem": "carolina",
+     "ops": [
+      {
+       "img": "zesardinha"
+      },
+      {
+       "img": "filipe"
+      },
+      {
+       "img": "rudolfo"
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "q": "Quem veio do céu para ajudar?",
+     "quem": "francisca",
+     "ops": [
+      {
+       "img": "nimbo"
+      },
+      {
+       "img": "dragao"
+      },
+      {
+       "img": "bia"
+      }
+     ],
+     "ok": 2
+    }
+   ]
+  },
+  {
+   "n": 108,
+   "t": "Natal 8 · A Noite de Natal",
+   "capa": "painatal",
+   "pags": [
+    {
+     "c": "polonoite",
+     "q": [
+      "painatal"
+     ],
+     "x": [
+      "Chegou a noite de Natal. O trenó estava carregado de presentes até cima, e as renas já batiam com os cascos na neve."
+     ],
+     "o": {
+      "treno": 1,
+      "presentes": 1
+     }
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "painatal",
+      "rudolfo"
+     ],
+     "x": [
+      [
+       "painatal",
+       "Rudolfo, vais à frente. O teu nariz e a estrela da Carolina vão mostrar-nos o caminho."
+      ],
+      [
+       "rudolfo",
+       "Nariz aceso, caminho certo!"
+      ]
+     ],
+     "o": {
+      "treno": 1
+     }
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "painatal",
+      "francisca"
+     ],
+     "x": [
+      [
+       "painatal",
+       "E tu, Francisca, vens comigo. Foste tu que salvaste o Natal."
+      ],
+      [
+       "francisca",
+       "Não fui eu sozinha. Fomos todos!"
+      ]
+     ],
+     "o": {
+      "treno": 1
+     }
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "carolina"
+     ],
+     "x": [
+      "A Carolina esticou os ramos para o céu e a estrela lançou um raio de luz dourada, comprido, comprido, até onde os olhos já não viam.",
+      [
+       "carolina",
+       "Boa viagem! As minhas luzes são para todos!"
+      ]
+     ],
+     "o": {
+      "neve": 1
+     }
+    },
+    {
+     "c": "ceu",
+     "q": [
+      "painatal",
+      "francisca"
+     ],
+     "x": [
+      "O trenó subiu no céu. Ho, ho, ho! Lá em baixo, as cidades pareciam caixinhas de joias, cheias de luzinhas."
+     ]
+    },
+    {
+     "c": "ceu",
+     "q": [
+      "zesardinha"
+     ],
+     "x": [
+      "O Zé Sardinha ia sentado ao lado da Francisca, de botas novas. A Joana tinha-lhe feito umas, amarelas como as outras.",
+      [
+       "zesardinha",
+       "Próxima paragem: a casa do Balu! Depois a colina do Gelino e o castelo da Lila!"
+      ]
+     ]
+    },
+    {
+     "c": "colina",
+     "q": [
+      "gelino"
+     ],
+     "x": [
+      "Em cada casa, o Pai Natal deixava um presente. Na casota do Balu, um osso com um laço. Na colina gelada, um gelado de banana que nunca derrete, para o Gelino."
+     ],
+     "o": {
+      "neve": 1,
+      "gelado": 1
+     }
+    },
+    {
+     "c": "bosque",
+     "q": [
+      "painatal",
+      "francisca"
+     ],
+     "x": [
+      "Por fim, o trenó pousou num jardim pequenino, lá na Estela. Era a casa da Francisca!"
+     ],
+     "o": {
+      "neve": 1,
+      "treno": 1
+     }
+    },
+    {
+     "c": "quarto",
+     "q": [
+      "painatal",
+      "francisca"
+     ],
+     "x": [
+      [
+       "painatal",
+       "Obrigado, Francisca. Pediste um Natal feliz para todos os teus amigos. E foi isso mesmo que ajudaste a fazer."
+      ],
+      "Deu-lhe um beijinho na testa, com cheirinho a bolachas."
+     ],
+     "o": {
+      "noite": 1
+     }
+    },
+    {
+     "c": "quarto",
+     "q": [
+      "francisca"
+     ],
+     "x": [
+      "A Francisca enfiou-se na cama, bem aconchegada. O balde brilhou três vezes, plim, plim, plim, e o relógio voltou a andar: tic-tac, tic-tac."
+     ],
+     "o": {
+      "noite": 1,
+      "relogio": 1
+     },
+     "b": 1,
+     "plim": 1
+    },
+    {
+     "c": "quarto",
+     "q": [
+      "francisca"
+     ],
+     "x": [
+      "De manhã, acordou com cheiro a canela. Debaixo da árvore da sala estava um presente com um laço vermelho. O laço mais bonito do mundo."
+     ],
+     "o": {
+      "presentes": 1
+     }
+    },
+    {
+     "c": "quarto",
+     "q": [
+      "francisca",
+      "bruno"
+     ],
+     "x": [
+      "Lá dentro havia uma bola de neve de vidro. Quando a abanou, a neve rodopiou... e lá dentro estavam todos, e uma sardinha de botas amarelas a acenar.",
+      [
+       "bruno",
+       "Bom dia, afilhada! Feliz Natal! O que é isso?"
+      ],
+      [
+       "francisca",
+       "É o Natal mais feliz de sempre, padrinho."
+      ]
+     ]
+    },
+    {
+     "c": "polonoite",
+     "q": [
+      "carolina",
+      "zesardinha",
+      "rudolfo",
+      "filipe",
+      "mario"
+     ],
+     "x": [
+      "E lá longe, no Polo Norte, a Carolina brilhava, rodeada de amigos. Porque a luz do Natal não está nos presentes. Está nos amigos que nos aquecem o coração.",
+      "Feliz Natal! Fim."
+     ],
+     "o": {
+      "neve": 1
+     }
+    }
+   ],
+   "perg": [
+    {
+     "q": "Quem foi à frente do trenó?",
+     "quem": "painatal",
+     "ops": [
+      {
+       "img": "maia"
+      },
+      {
+       "img": "rudolfo"
+      },
+      {
+       "img": "balu"
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "q": "O que estava dentro do presente da Francisca?",
+     "quem": "francisca",
+     "ops": [
+      {
+       "svg": "coroa",
+       "d": "uma coroa"
+      },
+      {
+       "svg": "mota",
+       "d": "uma mota"
+      },
+      {
+       "svg": "gelo",
+       "d": "uma bola de neve de vidro"
+      }
+     ],
+     "ok": 2
+    },
+    {
+     "q": "Onde mora o Pai Natal?",
+     "quem": "zesardinha",
+     "ops": [
+      {
+       "cena": "polo",
+       "d": "no Polo Norte"
+      },
+      {
+       "cena": "feliz",
+       "d": "no parque"
+      },
+      {
+       "cena": "castelo",
+       "d": "num castelo"
+      }
+     ],
+     "ok": 0
+    }
+   ]
   }
  ],
  "factos": [
@@ -26908,6 +29064,46 @@
   [
    "rosinha",
    "Lama! Lama! Splash!"
+  ],
+  [
+   "zesardinha",
+   "Olá, olá! Sardinha de botas nunca escorrega!"
+  ],
+  [
+   "carolina",
+   "As minhas luzes são para todos!"
+  ],
+  [
+   "rudolfo",
+   "Nariz aceso, caminho certo!"
+  ],
+  [
+   "joaquim",
+   "Martelo na mão, brinquedo feito!"
+  ],
+  [
+   "afonso",
+   "Calma, está tudo na lista."
+  ],
+  [
+   "joana",
+   "Um laço bonito faz um presente feliz!"
+  ],
+  [
+   "painatal",
+   "Ho, ho, ho! Feliz Natal!"
+  ],
+  [
+   "maenatal",
+   "Bolachinhas quentinhas para quem tem frio!"
+  ],
+  [
+   "filipe",
+   "Um abraço gelado, mas cheio de carinho!"
+  ],
+  [
+   "mario",
+   "Crac! Sempre de guarda!"
   ]
  ],
  "adivinhas": {
@@ -27055,6 +29251,46 @@
   "tuninhobranco": [
    "Sou um peixe branquinho como uma pérola.",
    "Vivo num aquário com pernas e sou inventor."
+  ],
+  "zesardinha": [
+   "Vivo no mar, mas ando em terra com umas botas amarelas.",
+   "Levo as cartas de Natal pelo rio até ao Polo Norte."
+  ],
+  "carolina": [
+   "Tenho bolas, luzinhas e uma estrela lá no cimo.",
+   "Sou verde e uso meias às riscas."
+  ],
+  "rudolfo": [
+   "Tenho hastes na cabeça e um casaco aos quadrados.",
+   "O meu nariz vermelho brilha no escuro."
+  ],
+  "joaquim": [
+   "Sou um elfo de caracóis cor de laranja.",
+   "Ando sempre de martelo na mão a fazer brinquedos."
+  ],
+  "afonso": [
+   "Sou um elfo e uso uns óculos redondinhos.",
+   "Sou eu que guardo a lista dos meninos."
+  ],
+  "joana": [
+   "Sou uma elfa com tranças e laços vermelhos.",
+   "Embrulho presentes mais depressa do que ninguém."
+  ],
+  "painatal": [
+   "Tenho uma barba branca e um fato vermelho.",
+   "Na noite de Natal, ando de trenó a deixar presentes."
+  ],
+  "maenatal": [
+   "Tenho o cabelo branco apanhado e uns óculos dourados.",
+   "Faço bolachas em forma de estrela."
+  ],
+  "filipe": [
+   "Sou feito de neve e tenho um nariz de cenoura.",
+   "Uso chapéu alto e um cachecol às riscas."
+  ],
+  "mario": [
+   "Sou um soldadinho de madeira com um chapéu alto e preto.",
+   "Parto nozes com os dentes e nunca durmo."
   ]
  },
  "situacoes": [
@@ -27398,6 +29634,21 @@
   {
    "id": "ceu",
    "nome": "Céu",
+   "img": ""
+  },
+  {
+   "id": "polo",
+   "nome": "Polo Norte",
+   "img": ""
+  },
+  {
+   "id": "polonoite",
+   "nome": "Polo Norte à noite",
+   "img": ""
+  },
+  {
+   "id": "oficina",
+   "nome": "Oficina do Pai Natal",
    "img": ""
   }
  ]
