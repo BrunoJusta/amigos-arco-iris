@@ -10,6 +10,7 @@ export const OBJETOS = [
   ['faisca', 'Faísca'], ['cogumelos', 'Cogumelos'], ['pirilampos', 'Pirilampos'], ['escadagelo', 'Escada de gelo'], ['livro', 'Livro'], ['bola', 'Bola'], ['piquenique', 'Piquenique'],
   ['bolo', 'Bolo'], ['bandeirinhas', 'Bandeirinhas'], ['caldeirao', 'Caldeirão'], ['magia', 'Pó mágico'], ['gelado', 'Gelado'], ['trovoada', 'Trovoada'], ['cabana', 'Cabana'], ['pocas', 'Poças'], ['cogumelocasa', 'Casinha-cogumelo'],
   ['nevoeiro', 'Nevoeiro'], ['baldepartido', 'Balde rachado'], ['faiscacor', 'Faísca colorida'], ['nuvenzinha', 'Nuvenzinha'], ['carta', 'Carta'],
+  ['neve', 'Neve a cair'], ['presentes', 'Presentes'], ['treno', 'Trenó'], ['bolachas', 'Bolachas-estrela'],
 ];
 const TIPOS = [['img', 'Personagem'], ['cor', 'Cor'], ['num', 'Luzes'], ['cena', 'Cenário'], ['svg', 'Desenho'], ['obj', 'Objeto']];
 const tipoDe = (o) => (o.img ? 'img' : o.cor ? 'cor' : o.num ? 'num' : o.cena ? 'cena' : o.obj ? 'obj' : 'svg');
@@ -43,7 +44,7 @@ export function Previa({ p, pers, cena }) {
   );
 }
 
-export default function Livros({ livros, set, juntarPers, pers, cenarios, cena, confirmar, irPara }) {
+export default function Livros({ livros, set, juntarPers, juntarCen, pers, cenarios, cena, confirmar, irPara }) {
   const [sel, setSel] = useState(0);
   const [aba, setAba] = useState('pags');
   const [pi, setPi] = useState(0);
@@ -82,6 +83,10 @@ export default function Livros({ livros, set, juntarPers, pers, cenarios, cena, 
     const usados = new Set(lista.flatMap((l) => [l.capa, ...(l.pags || []).flatMap((p) => [...(p.q || []), ...(p.x || []).filter(Array.isArray).map((x) => x[0])]), ...(l.perg || []).flatMap((q) => [q.quem, ...q.ops.map((o) => o.img)])]).filter(Boolean));
     const faltam = (extras.personagens || []).filter((p) => usados.has(p.id) && !pers.some((x) => x.id === p.id));
     if (faltam.length && juntarPers) juntarPers(faltam, extras);
+    // cenários novos da app que estes livros usam e que ainda não estão no conteúdo guardado
+    const cens = new Set(lista.flatMap((l) => (l.pags || []).map((p) => p.c)));
+    const faltamC = (extras.cenarios || []).filter((c) => cens.has(c.id) && !cenarios.some((x) => x.id === c.id));
+    if (faltamC.length && juntarCen) juntarCen(faltamC);
   }
   function juntar(l) {
     set([...livros, { ...l, n: livros.length + 1 }]); setSel(livros.length);
